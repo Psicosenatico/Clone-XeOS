@@ -1,0 +1,286 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		110011111111111111111111 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 220022222222222222222222 /* AppDelegate.swift */; };
+		110111111111111111111111 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 220122222222222222222222 /* SceneDelegate.swift */; };
+		110211111111111111111111 /* DesktopViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 220222222222222222222222 /* DesktopViewController.swift */; };
+		110311111111111111111111 /* PhoneViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 220322222222222222222222 /* PhoneViewController.swift */; };
+		110411111111111111111111 /* DesktopBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 220422222222222222222222 /* DesktopBridge.swift */; };
+		110511111111111111111111 /* index.html in Resources */ = {isa = PBXBuildFile; fileRef = 220522222222222222222222 /* index.html */; };
+		110611111111111111111111 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 220622222222222222222222 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		220022222222222222222222 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		220122222222222222222222 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		220222222222222222222222 /* DesktopViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesktopViewController.swift; sourceTree = "<group>"; };
+		220322222222222222222222 /* PhoneViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneViewController.swift; sourceTree = "<group>"; };
+		220422222222222222222222 /* DesktopBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesktopBridge.swift; sourceTree = "<group>"; };
+		220522222222222222222222 /* index.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = index.html; sourceTree = "<group>"; };
+		220622222222222222222222 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		220722222222222222222222 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		333333333333333333333333 /* DesktopApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DesktopApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D3D3D3D3D3D3D3D3D3D3D3D3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C3C3C3C3C3C3C3C3C3C3C3C3 = {
+			isa = PBXGroup;
+			children = (
+				C4C4C4C4C4C4C4C4C4C4C4C4 /* DesktopApp */,
+				C7C7C7C7C7C7C7C7C7C7C7C7 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C4C4C4C4C4C4C4C4C4C4C4C4 /* DesktopApp */ = {
+			isa = PBXGroup;
+			children = (
+				C5C5C5C5C5C5C5C5C5C5C5C5 /* Sources */,
+				C6C6C6C6C6C6C6C6C6C6C6C6 /* Resources */,
+				220622222222222222222222 /* Assets.xcassets */,
+				220722222222222222222222 /* Info.plist */,
+			);
+			path = DesktopApp;
+			sourceTree = "<group>";
+		};
+		C5C5C5C5C5C5C5C5C5C5C5C5 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				220022222222222222222222 /* AppDelegate.swift */,
+				220122222222222222222222 /* SceneDelegate.swift */,
+				220222222222222222222222 /* DesktopViewController.swift */,
+				220322222222222222222222 /* PhoneViewController.swift */,
+				220422222222222222222222 /* DesktopBridge.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		C6C6C6C6C6C6C6C6C6C6C6C6 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				220522222222222222222222 /* index.html */,
+				220622222222222222222222 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		C7C7C7C7C7C7C7C7C7C7C7C7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				333333333333333333333333 /* DesktopApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B2B2B2B2B2B2B2B2B2B2B2B2 /* DesktopApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E2E2E2E2E2E2E2E2E2E2E2E2 /* Build configuration list for PBXNativeTarget "DesktopApp" */;
+			buildPhases = (
+				D1D1D1D1D1D1D1D1D1D1D1D1 /* Sources */,
+				D3D3D3D3D3D3D3D3D3D3D3D3 /* Frameworks */,
+				D2D2D2D2D2D2D2D2D2D2D2D2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DesktopApp;
+			productName = DesktopApp;
+			productReference = 333333333333333333333333 /* DesktopApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A1A1A1A1A1A1A1A1A1A1A1A1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					B2B2B2B2B2B2B2B2B2B2B2B2 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = E1E1E1E1E1E1E1E1E1E1E1E1 /* Build configuration list for PBXProject "DesktopApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = pt_BR;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				pt_BR,
+				Base,
+			);
+			mainGroup = C3C3C3C3C3C3C3C3C3C3C3C3;
+			productRefGroup = C7C7C7C7C7C7C7C7C7C7C7C7 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B2B2B2B2B2B2B2B2B2B2B2B2 /* DesktopApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D2D2D2D2D2D2D2D2D2D2D2D2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				110511111111111111111111 /* index.html in Resources */,
+				110611111111111111111111 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D1D1D1D1D1D1D1D1D1D1D1D1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				110011111111111111111111 /* AppDelegate.swift in Sources */,
+				110111111111111111111111 /* SceneDelegate.swift in Sources */,
+				110211111111111111111111 /* DesktopViewController.swift in Sources */,
+				110311111111111111111111 /* PhoneViewController.swift in Sources */,
+				110411111111111111111111 /* DesktopBridge.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		F1F1F1F1F1F1F1F1F1F1F1F1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LOCALIZATION_PREFS_STRING = pt_BR;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		F2F2F2F2F2F2F2F2F2F2F2F2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LOCALIZATION_PREFS_STRING = pt_BR;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		F3F3F3F3F3F3F3F3F3F3F3F3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = DesktopApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dione.desktop;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		F4F4F4F4F4F4F4F4F4F4F4F4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = DesktopApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dione.desktop;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E1E1E1E1E1E1E1E1E1E1E1E1 /* Build configuration list for PBXProject "DesktopApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F1F1F1F1F1F1F1F1F1F1F1F1 /* Debug */,
+				F2F2F2F2F2F2F2F2F2F2F2F2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E2E2E2E2E2E2E2E2E2E2E2E2 /* Build configuration list for PBXNativeTarget "DesktopApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F3F3F3F3F3F3F3F3F3F3F3F3 /* Debug */,
+				F4F4F4F4F4F4F4F4F4F4F4F4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A1A1A1A1A1A1A1A1A1A1A1A1 /* Project object */;
+}
