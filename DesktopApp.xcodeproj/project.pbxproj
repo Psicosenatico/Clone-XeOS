@@ -14,6 +14,9 @@
 		110411111111111111111111 /* DesktopBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 220422222222222222222222 /* DesktopBridge.swift */; };
 		110511111111111111111111 /* index.html in Resources */ = {isa = PBXBuildFile; fileRef = 220522222222222222222222 /* index.html */; };
 		110611111111111111111111 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 220622222222222222222222 /* Assets.xcassets */; };
+		110822222222222222222222 /* css in Resources */ = {isa = PBXBuildFile; fileRef = 220822222222222222222222 /* css */; };
+		110922222222222222222222 /* js in Resources */ = {isa = PBXBuildFile; fileRef = 220922222222222222222222 /* js */; };
+		111022222222222222222222 /* wallpaper in Resources */ = {isa = PBXBuildFile; fileRef = 221022222222222222222222 /* wallpaper */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -24,6 +27,9 @@
 		220422222222222222222222 /* DesktopBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesktopBridge.swift; sourceTree = "<group>"; };
 		220522222222222222222222 /* index.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = index.html; sourceTree = "<group>"; };
 		220622222222222222222222 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		220822222222222222222222 /* css */ = {isa = PBXFileReference; lastKnownFileType = folder; path = css; sourceTree = "<group>"; };
+		220922222222222222222222 /* js */ = {isa = PBXFileReference; lastKnownFileType = folder; path = js; sourceTree = "<group>"; };
+		221022222222222222222222 /* wallpaper */ = {isa = PBXFileReference; lastKnownFileType = folder; path = wallpaper; sourceTree = "<group>"; };
 		220722222222222222222222 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		333333333333333333333333 /* DesktopApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DesktopApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -75,6 +81,9 @@
 			children = (
 				220522222222222222222222 /* index.html */,
 				220622222222222222222222 /* Assets.xcassets */,
+				220822222222222222222222 /* css */,
+				220922222222222222222222 /* js */,
+				221022222222222222222222 /* wallpaper */,
 			);
 			path = Resources;
 			sourceTree = "<group>";
@@ -148,6 +157,9 @@
 			files = (
 				110511111111111111111111 /* index.html in Resources */,
 				110611111111111111111111 /* Assets.xcassets in Resources */,
+				110822222222222222222222 /* css in Resources */,
+				110922222222222222222222 /* js in Resources */,
+				111022222222222222222222 /* wallpaper in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
